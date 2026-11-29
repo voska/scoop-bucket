@@ -1,19 +1,19 @@
 {
-    "version": "0.3.2",
+    "version": "0.3.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/voska/loby/releases/download/v0.3.2/loby_0.3.2_Windows_x86_64.zip",
+            "url": "https://github.com/voska/loby/releases/download/v0.3.3/loby_0.3.3_Windows_x86_64.zip",
             "bin": [
                 "loby.exe"
             ],
-            "hash": "93af4c648377bb36bceff43e80d5dda691986b5953740bac3be29aeae72f712a"
+            "hash": "b7376da85f1e1f9287e0ff88a67fe722bbbd2ea1700640c538e45f9baa9d4394"
         },
         "arm64": {
-            "url": "https://github.com/voska/loby/releases/download/v0.3.2/loby_0.3.2_Windows_arm64.zip",
+            "url": "https://github.com/voska/loby/releases/download/v0.3.3/loby_0.3.3_Windows_arm64.zip",
             "bin": [
                 "loby.exe"
             ],
-            "hash": "3733afb602e577abb39e18fe1ea0a269b696671e74c137e738344c9fa44c74fb"
+            "hash": "6a6ad128a87f7151ed78e1bbda7f9ce161bd6ed4f0f99d268c4311eb20ba6f3a"
         }
     },
     "homepage": "https://lobycli.com",
