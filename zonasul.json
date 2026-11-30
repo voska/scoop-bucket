@@ -1,19 +1,19 @@
 {
-    "version": "0.9.1",
+    "version": "0.9.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/voska/zonasul/releases/download/v0.9.1/zonasul_0.9.1_windows_amd64.zip",
+            "url": "https://github.com/voska/zonasul/releases/download/v0.9.2/zonasul_0.9.2_windows_amd64.zip",
             "bin": [
                 "zonasul.exe"
             ],
-            "hash": "35d2d0436db057fcde82e7da1f239e4715c6bf240e3dd33275bbc989782c5ca7"
+            "hash": "3169feb419533d78684cd656779d950bfd3338dae79742463cecb49f386de5ee"
         },
         "arm64": {
-            "url": "https://github.com/voska/zonasul/releases/download/v0.9.1/zonasul_0.9.1_windows_arm64.zip",
+            "url": "https://github.com/voska/zonasul/releases/download/v0.9.2/zonasul_0.9.2_windows_arm64.zip",
             "bin": [
                 "zonasul.exe"
             ],
-            "hash": "766c58f2e88241d49a4b62a114d1a94a10278f94210b597ae0d6a97eb13bd566"
+            "hash": "792c2ba67927e32b08dd4f04e2542b3160b6138309865e930417ef368f16be43"
         }
     }
 }
