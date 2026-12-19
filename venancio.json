@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/voska/venancio/releases/download/v0.2.0/venancio_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/voska/venancio/releases/download/v0.2.1/venancio_0.2.1_windows_amd64.zip",
             "bin": [
                 "venancio.exe"
             ],
-            "hash": "8af1018df7de4bfcfb87711973b732cfb63b3ab5b86c5409b7d79739189938ef"
+            "hash": "e832f41eee057a00381f1fc03495aeb0f28ad09c7c6b740dc42dbb25422ae6e6"
         },
         "arm64": {
-            "url": "https://github.com/voska/venancio/releases/download/v0.2.0/venancio_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/voska/venancio/releases/download/v0.2.1/venancio_0.2.1_windows_arm64.zip",
             "bin": [
                 "venancio.exe"
             ],
-            "hash": "1c9f24c540b888e704a8e9677119a50c2c7dce7d7f279f84a082a22530cf12bb"
+            "hash": "b0a7e6ab1fb99a818f02ab16a9725953ae4e331c6735717f193122bff7732171"
         }
     }
 }
