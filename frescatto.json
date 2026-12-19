@@ -1,19 +1,19 @@
 {
-    "version": "0.6.1",
+    "version": "0.6.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/voska/frescatto/releases/download/v0.6.1/frescatto_0.6.1_windows_amd64.zip",
+            "url": "https://github.com/voska/frescatto/releases/download/v0.6.2/frescatto_0.6.2_windows_amd64.zip",
             "bin": [
                 "frescatto.exe"
             ],
-            "hash": "308b348dd76558c34f130e8c13555e7294d065c0349e687a670f8af6b4c36f7a"
+            "hash": "f52444bbb1bf9f0f90e14590682f9d933767bc92f64c58150fcedb1f4a29cec6"
         },
         "arm64": {
-            "url": "https://github.com/voska/frescatto/releases/download/v0.6.1/frescatto_0.6.1_windows_arm64.zip",
+            "url": "https://github.com/voska/frescatto/releases/download/v0.6.2/frescatto_0.6.2_windows_arm64.zip",
             "bin": [
                 "frescatto.exe"
             ],
-            "hash": "5cbb3664d69a76417ba71108de775c61ee44cff8ec66ca97e1ca7f4c89ad1127"
+            "hash": "6e815c52c532b77544f1bc1906fed49a6a544f19b88a6a24936281344fff48c3"
         }
     }
 }
