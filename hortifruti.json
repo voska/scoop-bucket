@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/voska/hortifruti/releases/download/v0.2.0/hortifruti_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/voska/hortifruti/releases/download/v0.2.1/hortifruti_0.2.1_windows_amd64.zip",
             "bin": [
                 "hortifruti.exe"
             ],
-            "hash": "f2ff70313f2f582345ab7f4b785c717f5d5a98b22d1e14652b39dc0e89e094f8"
+            "hash": "fdf4a912624c71ebb3adb2e7f0eb0a06f65bfb66a5f8faca420716efb600d8bf"
         },
         "arm64": {
-            "url": "https://github.com/voska/hortifruti/releases/download/v0.2.0/hortifruti_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/voska/hortifruti/releases/download/v0.2.1/hortifruti_0.2.1_windows_arm64.zip",
             "bin": [
                 "hortifruti.exe"
             ],
-            "hash": "b97edd6b85e80e7a9f5c042b45d7b6f3147a072f60176045b393de3a2611e3ed"
+            "hash": "6b9c20f42f6285f6defb04f97e7ac439f0162986c9686f55adfca514ca689e9a"
         }
     }
 }
