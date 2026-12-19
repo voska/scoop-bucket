@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/voska/mantiqueira/releases/download/v0.2.0/mantiqueira_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/voska/mantiqueira/releases/download/v0.2.1/mantiqueira_0.2.1_windows_amd64.zip",
             "bin": [
                 "mantiqueira.exe"
             ],
-            "hash": "da6283c91bf1e8ffa210665b8f9e30bea25d3b973fbe57e3c78521b937278ba8"
+            "hash": "5bf362f2c6dfb0da356dafef29b6b6fd85a5b13eb0481b280da3dc4b70cb9adf"
         },
         "arm64": {
-            "url": "https://github.com/voska/mantiqueira/releases/download/v0.2.0/mantiqueira_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/voska/mantiqueira/releases/download/v0.2.1/mantiqueira_0.2.1_windows_arm64.zip",
             "bin": [
                 "mantiqueira.exe"
             ],
-            "hash": "2a7114ab0b54a091b0292ea82deba6b3bdabf970c0f69c742e50bb9596b23e2f"
+            "hash": "9fa89689000ba19d998aee1ccea201d08763877aa846e991ced5d6fa4e0e6493"
         }
     }
 }
