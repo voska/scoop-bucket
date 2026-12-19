@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/voska/prezunic/releases/download/v0.2.0/prezunic_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/voska/prezunic/releases/download/v0.2.1/prezunic_0.2.1_windows_amd64.zip",
             "bin": [
                 "prezunic.exe"
             ],
-            "hash": "a4d0212c4af1c92d8c9e4d73af9dcaaa2b81742dbccbc0ca60c644b8e2150da1"
+            "hash": "219e992c181f7e60faa5662dc002a6bd41a893b5698834c6a8c7145e98b9ba32"
         },
         "arm64": {
-            "url": "https://github.com/voska/prezunic/releases/download/v0.2.0/prezunic_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/voska/prezunic/releases/download/v0.2.1/prezunic_0.2.1_windows_arm64.zip",
             "bin": [
                 "prezunic.exe"
             ],
-            "hash": "e9b863c6ac35b837bcb6dbfc7327d93d30b30b63b82c87060eb1a1e716fbe200"
+            "hash": "1e5411f0f2aeb68ad93eda01411aa58094015d02ffdd4077c8bfce0e7a6dd7f5"
         }
     }
 }
