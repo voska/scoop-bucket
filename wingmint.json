@@ -1,0 +1,22 @@
+{
+    "version": "0.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/voska/wingmint/releases/download/v0.1.1/wingmint_0.1.1_windows_amd64.zip",
+            "bin": [
+                "wingmint.exe"
+            ],
+            "hash": "a753c82a7efbe8219a6bc34cf7a759f3324036adb69d536feff070ccc78211a4"
+        },
+        "arm64": {
+            "url": "https://github.com/voska/wingmint/releases/download/v0.1.1/wingmint_0.1.1_windows_arm64.zip",
+            "bin": [
+                "wingmint.exe"
+            ],
+            "hash": "ca536c807f995d3dcda6679c50b91e1bf4c60cca08802f39ad639e4479dbdb98"
+        }
+    },
+    "homepage": "https://github.com/voska/wingmint",
+    "license": "MIT",
+    "description": "Wingmint flying club CLI for humans and AI agents"
+}
