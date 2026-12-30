@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/voska/openbooks/releases/download/v0.1.0/books_0.1.0_windows_amd64.zip",
+            "bin": [
+                "books.exe"
+            ],
+            "hash": "e8455260ffc9e3005fd698e1bc698f61109d64f5faa4eb0a7849f21fe3688c5e"
+        },
+        "arm64": {
+            "url": "https://github.com/voska/openbooks/releases/download/v0.1.0/books_0.1.0_windows_arm64.zip",
+            "bin": [
+                "books.exe"
+            ],
+            "hash": "c4197e7fc72ddd0ef8c62ff8740e9c7194591ecbcd8b245a46fbc023dadc7747"
+        }
+    },
+    "homepage": "https://github.com/voska/openbooks",
+    "license": "Apache-2.0",
+    "description": "Headless, self-hosted double-entry accounting CLI \u0026 API for humans and AI agents"
+}
