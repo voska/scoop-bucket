@@ -1,19 +1,19 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/voska/openbooks/releases/download/v0.1.1/books_0.1.1_windows_amd64.zip",
+            "url": "https://github.com/voska/openbooks/releases/download/v0.1.2/books_0.1.2_windows_amd64.zip",
             "bin": [
                 "books.exe"
             ],
-            "hash": "2599ef8cee793413aed5f5a86f6b5bfd260fdf7e521b8dcb73e514cb4048932d"
+            "hash": "db5cc6bb499e4704ad249054a8d2643ec055ca1e30d6336d9adbe0ccdbde5476"
         },
         "arm64": {
-            "url": "https://github.com/voska/openbooks/releases/download/v0.1.1/books_0.1.1_windows_arm64.zip",
+            "url": "https://github.com/voska/openbooks/releases/download/v0.1.2/books_0.1.2_windows_arm64.zip",
             "bin": [
                 "books.exe"
             ],
-            "hash": "0f3ebbf3484437d4ce1f569bcc85bdf1b9101a1a0d2959bb3c01657b08746414"
+            "hash": "82f8c410af773c0b237a6f7a72dbb69d09cad9890d706442a985521b0ef98cad"
         }
     },
     "homepage": "https://github.com/voska/openbooks",
