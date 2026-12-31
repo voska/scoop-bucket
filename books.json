@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/voska/openbooks/releases/download/v0.2.0/books_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/voska/openbooks/releases/download/v0.2.1/books_0.2.1_windows_amd64.zip",
             "bin": [
                 "books.exe"
             ],
-            "hash": "fe05773b4655b306df889ceb350c00025db2f282571cfd7ab2e2fa0962dc3ca8"
+            "hash": "dc435aae03dabe17c8ff009ad4852cf47781a06d3dafc9628eb4ce004eca79e0"
         },
         "arm64": {
-            "url": "https://github.com/voska/openbooks/releases/download/v0.2.0/books_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/voska/openbooks/releases/download/v0.2.1/books_0.2.1_windows_arm64.zip",
             "bin": [
                 "books.exe"
             ],
-            "hash": "cab7925bb3d0aad7fd6ee1650ce589b42779665b9b767c95e2ede0d8685e8f00"
+            "hash": "fed269e0a879cc2541ca177b9b5bc78ac90171892d1577452cd165571412a7ca"
         }
     },
     "homepage": "https://books.cash",
